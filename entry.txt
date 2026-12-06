@@ -1,0 +1,1 @@
+All checks passed, which is exactly how we knew production was down — the tests were green, the users were gone, and the dashboard was a screensaver.
